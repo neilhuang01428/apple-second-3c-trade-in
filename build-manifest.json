@@ -1,7 +1,497 @@
 {
- "builtAt": "2026-12-21T05:37:27.788Z",
- "version": 1,
- "publishedAt": "2026-12-18 18:24",
+ "builtAt": "2026-12-21T08:45:29.617Z",
+ "version": 2,
+ "publishedAt": "2026-12-21 16:41",
+ "models": [
+  {
+   "slug": "ipad-pro-13-m5",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-duo",
+   "group": "iphone"
+  },
+  {
+   "slug": "mac-mini-m4-pro",
+   "group": "mac"
+  },
+  {
+   "slug": "macbook-air-13-m4",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-13-m4",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-18-pro-max",
+   "group": "iphone"
+  },
+  {
+   "slug": "mac-mini-m4",
+   "group": "mac"
+  },
+  {
+   "slug": "macbook-air-13-m3",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-12-9-m2",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-18-pro",
+   "group": "iphone"
+  },
+  {
+   "slug": "mac-mini-m2-pro",
+   "group": "mac"
+  },
+  {
+   "slug": "macbook-air-13-m2",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-12-9-m1",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-air",
+   "group": "iphone"
+  },
+  {
+   "slug": "mac-mini-m2",
+   "group": "mac"
+  },
+  {
+   "slug": "macbook-air-13-m1",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-12-9-gen-4",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-17-pro-max",
+   "group": "iphone"
+  },
+  {
+   "slug": "mac-mini-m1",
+   "group": "mac"
+  },
+  {
+   "slug": "macbook-air-15-m4",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-12-9-gen-3",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-17-pro",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-air-15-m3",
+   "group": "mac"
+  },
+  {
+   "slug": "iphone-17",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-air-15-m2",
+   "group": "mac"
+  },
+  {
+   "slug": "iphone-17e",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-13-m2",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-11-m5",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-16-pro-max",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-13-m1",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-11-m4",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-16-pro",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-14-m4-max",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-11-m2",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-16-plus",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-14-m4-pro",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-11-m1",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-16",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-14-m4",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-11-gen-2",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-16e",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-14-m3-max",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-pro-11-gen-1",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-15-pro-max",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-14-m3-pro",
+   "group": "mac"
+  },
+  {
+   "slug": "iphone-15-pro",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-14-m3",
+   "group": "mac"
+  },
+  {
+   "slug": "iphone-15-plus",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-14-m2-max",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-air-13-m4",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-15",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-14-m2-pro",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-air-13-m3",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-14-pro-max",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-14-m1-pro",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-air-13-m2",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-14-pro",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-16-m4-max",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-air-11-m4",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-14-plus",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-16-m4-pro",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-air-11-m3",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-14",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-16-m3-max",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-air-11-m2",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-13-pro-max",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-16-m3-pro",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-air-gen-5",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-13-pro",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-16-m2-max",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-air-gen-4",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-13",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-16-m2-pro",
+   "group": "mac"
+  },
+  {
+   "slug": "iphone-13-mini",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-16-m1-max",
+   "group": "mac"
+  },
+  {
+   "slug": "iphone-12-pro-max",
+   "group": "iphone"
+  },
+  {
+   "slug": "macbook-pro-16-m1-pro",
+   "group": "mac"
+  },
+  {
+   "slug": "ipad-mini-gen-8",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-12-pro",
+   "group": "iphone"
+  },
+  {
+   "slug": "ipad-mini-gen-7",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-12",
+   "group": "iphone"
+  },
+  {
+   "slug": "ipad-mini-gen-6",
+   "group": "ipad"
+  },
+  {
+   "slug": "iphone-12-mini",
+   "group": "iphone"
+  },
+  {
+   "slug": "ipad-mini-gen-5",
+   "group": "ipad"
+  },
+  {
+   "slug": "ipad-gen-11",
+   "group": "ipad"
+  },
+  {
+   "slug": "ipad-gen-10",
+   "group": "ipad"
+  },
+  {
+   "slug": "ipad-gen-9",
+   "group": "ipad"
+  },
+  {
+   "slug": "ipad-gen-8",
+   "group": "ipad"
+  },
+  {
+   "slug": "ipad-gen-7",
+   "group": "ipad"
+  },
+  {
+   "slug": "ipad-gen-6",
+   "group": "ipad"
+  }
+ ],
+ "gone": [
+  {
+   "slug": "ipad-air-gen-2",
+   "group": "ipad",
+   "to": "ipad",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "ipad-air-gen-3",
+   "group": "ipad",
+   "to": "ipad",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "ipad-gen-5",
+   "group": "ipad",
+   "to": "ipad",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "ipad-mini-gen-4",
+   "group": "ipad",
+   "to": "ipad",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "ipad-pro-10-5",
+   "group": "ipad",
+   "to": "ipad",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "ipad-pro-12-9-gen-1",
+   "group": "ipad",
+   "to": "ipad",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "ipad-pro-12-9-gen-2",
+   "group": "ipad",
+   "to": "ipad",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "ipad-pro-9-7",
+   "group": "ipad",
+   "to": "ipad",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-11",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-11-pro",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-11-pro-max",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-7",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-7-plus",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-8",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-8-plus",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-se-gen-2",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-se-gen-3",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-x",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-xr",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-xs",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  },
+  {
+   "slug": "iphone-xs-max",
+   "group": "iphone",
+   "to": "iphone",
+   "since": "2026-12-21"
+  }
+ ],
  "pages": [
   "index.html",
   "iphone/index.html",
@@ -30,10 +520,8 @@
   "ipad/ipad-pro-12-9-gen-3/index.html",
   "iphone/iphone-17-pro/index.html",
   "mac/macbook-air-15-m3/index.html",
-  "ipad/ipad-pro-12-9-gen-2/index.html",
   "iphone/iphone-17/index.html",
   "mac/macbook-air-15-m2/index.html",
-  "ipad/ipad-pro-12-9-gen-1/index.html",
   "iphone/iphone-17e/index.html",
   "mac/macbook-pro-13-m2/index.html",
   "ipad/ipad-pro-11-m5/index.html",
@@ -54,10 +542,8 @@
   "ipad/ipad-pro-11-gen-1/index.html",
   "iphone/iphone-15-pro-max/index.html",
   "mac/macbook-pro-14-m3-pro/index.html",
-  "ipad/ipad-pro-10-5/index.html",
   "iphone/iphone-15-pro/index.html",
   "mac/macbook-pro-14-m3/index.html",
-  "ipad/ipad-pro-9-7/index.html",
   "iphone/iphone-15-plus/index.html",
   "mac/macbook-pro-14-m2-max/index.html",
   "ipad/ipad-air-13-m4/index.html",
@@ -84,10 +570,8 @@
   "ipad/ipad-air-gen-4/index.html",
   "iphone/iphone-13/index.html",
   "mac/macbook-pro-16-m2-pro/index.html",
-  "ipad/ipad-air-gen-3/index.html",
   "iphone/iphone-13-mini/index.html",
   "mac/macbook-pro-16-m1-max/index.html",
-  "ipad/ipad-air-gen-2/index.html",
   "iphone/iphone-12-pro-max/index.html",
   "mac/macbook-pro-16-m1-pro/index.html",
   "ipad/ipad-mini-gen-8/index.html",
@@ -97,26 +581,32 @@
   "ipad/ipad-mini-gen-6/index.html",
   "iphone/iphone-12-mini/index.html",
   "ipad/ipad-mini-gen-5/index.html",
-  "iphone/iphone-11-pro-max/index.html",
-  "ipad/ipad-mini-gen-4/index.html",
-  "iphone/iphone-11-pro/index.html",
   "ipad/ipad-gen-11/index.html",
-  "iphone/iphone-11/index.html",
   "ipad/ipad-gen-10/index.html",
-  "iphone/iphone-xs-max/index.html",
   "ipad/ipad-gen-9/index.html",
-  "iphone/iphone-xs/index.html",
   "ipad/ipad-gen-8/index.html",
-  "iphone/iphone-xr/index.html",
   "ipad/ipad-gen-7/index.html",
-  "iphone/iphone-x/index.html",
   "ipad/ipad-gen-6/index.html",
-  "iphone/iphone-8-plus/index.html",
+  "ipad/ipad-air-gen-2/index.html",
+  "ipad/ipad-air-gen-3/index.html",
   "ipad/ipad-gen-5/index.html",
-  "iphone/iphone-8/index.html",
-  "iphone/iphone-7-plus/index.html",
+  "ipad/ipad-mini-gen-4/index.html",
+  "ipad/ipad-pro-10-5/index.html",
+  "ipad/ipad-pro-12-9-gen-1/index.html",
+  "ipad/ipad-pro-12-9-gen-2/index.html",
+  "ipad/ipad-pro-9-7/index.html",
+  "iphone/iphone-11/index.html",
+  "iphone/iphone-11-pro/index.html",
+  "iphone/iphone-11-pro-max/index.html",
   "iphone/iphone-7/index.html",
+  "iphone/iphone-7-plus/index.html",
+  "iphone/iphone-8/index.html",
+  "iphone/iphone-8-plus/index.html",
+  "iphone/iphone-se-gen-2/index.html",
   "iphone/iphone-se-gen-3/index.html",
-  "iphone/iphone-se-gen-2/index.html"
+  "iphone/iphone-x/index.html",
+  "iphone/iphone-xr/index.html",
+  "iphone/iphone-xs/index.html",
+  "iphone/iphone-xs-max/index.html"
  ]
 }

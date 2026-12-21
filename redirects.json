@@ -1,4 +1,110 @@
 {
- "version": 1,
- "redirects": []
+ "version": 2,
+ "redirects": [
+  {
+   "from": "ipad-air-gen-2",
+   "to": "ipad",
+   "gone": true
+  },
+  {
+   "from": "ipad-air-gen-3",
+   "to": "ipad",
+   "gone": true
+  },
+  {
+   "from": "ipad-gen-5",
+   "to": "ipad",
+   "gone": true
+  },
+  {
+   "from": "ipad-mini-gen-4",
+   "to": "ipad",
+   "gone": true
+  },
+  {
+   "from": "ipad-pro-10-5",
+   "to": "ipad",
+   "gone": true
+  },
+  {
+   "from": "ipad-pro-12-9-gen-1",
+   "to": "ipad",
+   "gone": true
+  },
+  {
+   "from": "ipad-pro-12-9-gen-2",
+   "to": "ipad",
+   "gone": true
+  },
+  {
+   "from": "ipad-pro-9-7",
+   "to": "ipad",
+   "gone": true
+  },
+  {
+   "from": "iphone-11",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-11-pro",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-11-pro-max",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-7",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-7-plus",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-8",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-8-plus",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-se-gen-2",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-se-gen-3",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-x",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-xr",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-xs",
+   "to": "iphone",
+   "gone": true
+  },
+  {
+   "from": "iphone-xs-max",
+   "to": "iphone",
+   "gone": true
+  }
+ ]
 }
